@@ -4,7 +4,7 @@ import pandas as pd
 import numpy as np
 
 st.set_page_config(page_title="城市房价涨跌计算器", layout="centered")
-st.title("🏠 任泽平风格·城市房价打分器")
+st.title("🏠 ARRJ668东哥风格·城市房价打分器")
 st.markdown("> 人口、产业、土地、金融 4 大模块 12 指标，一键出涨跌概率")
 
 with st.expander("📊 使用说明"):
@@ -94,4 +94,5 @@ if st.button("🚀 开始计算"):
         else:
             prob = "下跌概率 >70%"
             st.error(prob)
+
     st.caption("详细子分 | 人口:{:.1f} 产业:{:.1f} 收入:{:.1f} 土地:{:.1f} 金融:{:.1f}".format(A,B,C,D,E))
